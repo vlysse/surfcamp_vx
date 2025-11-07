@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 18, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/ulyss/Desktop/surfcamp/client/app/page.tsx"],"sourcesContent":["import \"./globals.css\";\nimport React, {Fragment} from \"react\";\n\n\nasync function loader<T>(): Promise<any>{\n  const response= await fetch(\"http://localhost:1337/api/home-page\");\n  if(!response.ok) {\n    throw new Error(response.statusText);\n  }\n  return await response.json();\n}\n\nexport default async function HomeRoute(){\n  const request: any = await loader();\n  const data: any = request.data;\n  \n  return(<Fragment>\n    <h1 className=\"text-8xl\">{data.title}</h1>\n    <p>{data.description}</p>\n  </Fragment>)\n}\n"],"names":[],"mappings":";;;;;AACA;;;;AAGA,eAAe;IACb,MAAM,WAAU,MAAM,MAAM;IAC5B,IAAG,CAAC,SAAS,EAAE,EAAE;QACf,MAAM,IAAI,MAAM,SAAS,UAAU;IACrC;IACA,OAAO,MAAM,SAAS,IAAI;AAC5B;AAEe,eAAe;IAC5B,MAAM,UAAe,MAAM;IAC3B,MAAM,OAAY,QAAQ,IAAI;IAE9B,qBAAO,8OAAC,iNAAQ;;0BACd,8OAAC;gBAAG,WAAU;0BAAY,KAAK,KAAK;;;;;;0BACpC,8OAAC;0BAAG,KAAK,WAAW;;;;;;;;;;;;AAExB","debugId":null}}]
+}

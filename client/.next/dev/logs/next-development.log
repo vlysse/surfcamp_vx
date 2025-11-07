@@ -1,0 +1,26 @@
+[00:00:03.186] Server  LOG      ✓ Ready in 2.2s
+[00:00:09.292] Server  LOG      ○ Compiling / ...
+[00:00:11.143] Server  LOG     {}
+[00:00:11.991] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:01:06.783] Server  LOG     {}
+[00:01:07.395] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:05:16.927] Server  LOG     {}
+[00:05:16.982] Server  LOG     {}
+[00:05:52.077] Server  LOG     {}
+[00:05:52.131] Server  LOG     {}
+[00:06:06.526] Server  LOG     {}
+[00:06:07.104] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:06:32.973] Server  LOG     {}
+[00:06:33.046] Server  LOG     {}
+[00:06:39.950] Server  LOG      ✓ Compiled in 45ms
+[00:06:40.077] Server  LOG     {}
+[00:06:40.158] Server  LOG     {}
+[00:08:00.269] Server  LOG     {}
+[00:08:00.338] Server  LOG     {}
+[00:08:08.157] Server  LOG      ✓ Compiled in 50ms
+[00:08:08.304] Server  LOG     {}
+[00:08:08.422] Server  LOG     {}
+[00:09:03.149] Server  LOG     {}
+[00:09:03.222] Server  LOG     {}
+[00:15:39.868] Server  LOG      ✓ Compiled in 61ms
+[00:16:27.417] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
